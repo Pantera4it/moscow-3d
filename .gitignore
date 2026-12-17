@@ -1,0 +1,9 @@
+node_modules
+dist
+.env.local
+*.log
+.vite
+.vitest-cache
+audit-screenshots
+*.zip
+_inspect_metro.cjs

@@ -1,0 +1,31 @@
+{
+  "name": "moscow-3d",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MOSCOW 3D — цифровой двойник Москвы на CesiumJS + Three.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "extract-data": "node scripts/extract-legacy-data.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "3.0.0",
+    "cesium": "1.148.1",
+    "earcut": "3.0.2",
+    "pbf": "5.2.1",
+    "three": "0.187.0",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.4",
+    "vite-plugin-static-copy": "4.1.1",
+    "vitest": "5.1.2"
+  }
+}
